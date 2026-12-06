@@ -2,8 +2,19 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-06 07:00",
+  "last_closed_candle": "2026-12-06 14:45",
   "armed": [
+   {
+    "symbol": "PIUSDT.P",
+    "side": "SELL",
+    "anchor1": 0.04842,
+    "anchor1_time": "2026-12-06 05:00",
+    "anchor2": 0.04885,
+    "anchor2_time": "2026-12-06 13:45",
+    "anchor2_confirmed": "2026-12-06 13:45",
+    "trigger": 0.04842,
+    "status": "waiting entry (anchor 1 close)"
+   },
    {
     "symbol": "XLMUSDT.P",
     "side": "SELL",
@@ -27,28 +38,7 @@
     "status": "waiting entry (anchor 1 close)"
    }
   ],
-  "a1break_open": [
-   {
-    "symbol": "ATOMUSDT.P",
-    "side": "SELL",
-    "anchor1": 0.991,
-    "anchor1_time": "2026-12-05 23:15",
-    "anchor2": 0.999,
-    "anchor2_time": "2026-12-06 05:45",
-    "anchor2_confirmed": "2026-12-06 05:45",
-    "trigger": 0.991,
-    "id": "ATOMUSDT.P|SELL|2026-12-06 06:15",
-    "entry": 0.985,
-    "stop": 0.998,
-    "target": 0.959,
-    "entry_time": "2026-12-06 06:15",
-    "stop_pct": 1.32,
-    "variant": "Filter",
-    "status": "OPEN",
-    "last": 0.989,
-    "R_now": -0.31
-   }
-  ],
+  "a1break_open": [],
   "a1break_history": [
    {
     "symbol": "DOGEUSDT.P",
@@ -712,7 +702,7 @@
    }
   ],
   "closed_R": -12.0,
-  "run": "2026-12-06 07:26 IST"
+  "run": "2026-12-06 15:06 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1606,6 +1596,6 @@
   "closed_R": -9.0,
   "run": "2026-12-04 12:42 IST"
  },
- "updated": "2026-12-06 07:26 IST",
+ "updated": "2026-12-06 15:06 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
