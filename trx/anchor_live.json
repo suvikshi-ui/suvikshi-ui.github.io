@@ -2,10 +2,55 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-10 12:15",
-  "armed": [],
+  "last_closed_candle": "2026-12-11 05:15",
+  "armed": [
+   {
+    "symbol": "XRPUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.792,
+    "anchor1_time": "2026-12-10 01:00",
+    "anchor2": 0.7873,
+    "anchor2_time": "2026-12-11 02:30",
+    "anchor2_confirmed": "2026-12-11 02:30",
+    "trigger": 0.792,
+    "status": "waiting entry (anchor 1 close)"
+   },
+   {
+    "symbol": "WLFIUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.00732,
+    "anchor1_time": "2026-12-10 01:45",
+    "anchor2": 0.00723,
+    "anchor2_time": "2026-12-10 14:15",
+    "anchor2_confirmed": "2026-12-10 14:15",
+    "trigger": 0.00732,
+    "status": "waiting entry (anchor 1 close)"
+   }
+  ],
   "a1break_open": [],
   "a1break_history": [
+   {
+    "symbol": "BILLUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.00378,
+    "anchor1_time": "2026-12-10 01:45",
+    "anchor2": 0.003741,
+    "anchor2_time": "2026-12-10 15:15",
+    "anchor2_confirmed": "2026-12-10 15:15",
+    "trigger": 0.00378,
+    "id": "BILLUSDT.P|BUY|2026-12-10 17:30",
+    "entry": 0.003805,
+    "stop": 0.003752,
+    "target": 0.003911,
+    "entry_time": "2026-12-10 17:30",
+    "stop_pct": 1.393,
+    "variant": "Filter",
+    "status": "STOP",
+    "exit_time": "2026-12-10 20:15",
+    "R": -1.0,
+    "last": 0.003756,
+    "R_now": -0.92
+   },
    {
     "symbol": "CFGUSDT.P",
     "side": "BUY",
@@ -643,32 +688,10 @@
     "R": -1.0,
     "last": 494.91,
     "R_now": -0.96
-   },
-   {
-    "symbol": "BILLUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.00429,
-    "anchor1_time": "2026-12-03 23:45",
-    "anchor2": 0.00425,
-    "anchor2_time": "2026-12-04 10:15",
-    "anchor2_confirmed": "2026-12-04 10:15",
-    "trigger": 0.00429,
-    "id": "BILLUSDT.P|BUY|2026-12-04 12:00",
-    "entry": 0.004373,
-    "stop": 0.004249,
-    "target": 0.004621,
-    "entry_time": "2026-12-04 12:00",
-    "stop_pct": 2.836,
-    "variant": "Filter",
-    "status": "STOP",
-    "exit_time": "2026-12-04 19:15",
-    "R": -1.0,
-    "last": 0.004184,
-    "R_now": -1.52
    }
   ],
   "closed_R": -12.0,
-  "run": "2026-12-10 12:40 IST"
+  "run": "2026-12-11 05:30 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1524,6 +1547,6 @@
   "closed_R": -9.0,
   "run": "2026-12-10 12:40 IST"
  },
- "updated": "2026-12-10 12:40 IST",
+ "updated": "2026-12-11 05:30 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
