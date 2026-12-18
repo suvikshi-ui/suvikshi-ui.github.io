@@ -2,7 +2,7 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-18 20:30",
+  "last_closed_candle": "2026-12-19 01:00",
   "armed": [
    {
     "symbol": "NOTUSDT.P",
@@ -17,26 +17,6 @@
    }
   ],
   "a1break_open": [
-   {
-    "symbol": "ONDOUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.2053,
-    "anchor1_time": "2026-12-18 05:00",
-    "anchor2": 0.2036,
-    "anchor2_time": "2026-12-18 15:15",
-    "anchor2_confirmed": "2026-12-18 15:15",
-    "trigger": 0.2053,
-    "id": "ONDOUSDT.P|BUY|2026-12-18 20:00",
-    "entry": 0.2067,
-    "stop": 0.2026,
-    "target": 0.2149,
-    "entry_time": "2026-12-18 20:00",
-    "stop_pct": 1.984,
-    "variant": "Filter",
-    "status": "OPEN",
-    "last": 0.2063,
-    "R_now": -0.1
-   },
    {
     "symbol": "TAOUSDT.P",
     "side": "BUY",
@@ -54,11 +34,33 @@
     "stop_pct": 2.603,
     "variant": "Filter",
     "status": "OPEN",
-    "last": 159.34,
-    "R_now": -0.29
+    "last": 162.17,
+    "R_now": 0.39
    }
   ],
   "a1break_history": [
+   {
+    "symbol": "ONDOUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.2053,
+    "anchor1_time": "2026-12-18 05:00",
+    "anchor2": 0.2036,
+    "anchor2_time": "2026-12-18 15:15",
+    "anchor2_confirmed": "2026-12-18 15:15",
+    "trigger": 0.2053,
+    "id": "ONDOUSDT.P|BUY|2026-12-18 20:00",
+    "entry": 0.2067,
+    "stop": 0.2026,
+    "target": 0.2149,
+    "entry_time": "2026-12-18 20:00",
+    "stop_pct": 1.984,
+    "variant": "Filter",
+    "status": "TARGET",
+    "exit_time": "2026-12-18 23:00",
+    "R": 2.0,
+    "last": 0.2147,
+    "R_now": 1.95
+   },
    {
     "symbol": "ADAUSDT.P",
     "side": "BUY",
@@ -696,32 +698,10 @@
     "R": 2.0,
     "last": 3.778,
     "R_now": 2.29
-   },
-   {
-    "symbol": "CFGUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.04534,
-    "anchor1_time": "2026-12-10 07:15",
-    "anchor2": 0.04458,
-    "anchor2_time": "2026-12-11 05:30",
-    "anchor2_confirmed": "2026-12-11 05:30",
-    "trigger": 0.04534,
-    "id": "CFGUSDT.P|BUY|2026-12-11 15:15",
-    "entry": 0.04539,
-    "stop": 0.04508,
-    "target": 0.04601,
-    "entry_time": "2026-12-11 15:15",
-    "stop_pct": 0.683,
-    "variant": "No Filter",
-    "status": "TARGET",
-    "exit_time": "2026-12-11 16:00",
-    "R": 2.0,
-    "last": 0.04584,
-    "R_now": 1.45
    }
   ],
   "closed_R": 9.0,
-  "run": "2026-12-18 20:54 IST"
+  "run": "2026-12-19 01:22 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1537,6 +1517,6 @@
   "closed_R": 4.71,
   "run": "2026-12-18 14:19 IST"
  },
- "updated": "2026-12-18 20:54 IST",
+ "updated": "2026-12-19 01:22 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
