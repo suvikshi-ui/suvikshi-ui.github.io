@@ -2,7 +2,7 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-19 18:45",
+  "last_closed_candle": "2026-12-19 23:00",
   "armed": [
    {
     "symbol": "ATOMUSDT.P",
@@ -190,6 +190,28 @@
     "anchor2_confirmed": "2026-12-19 05:30",
     "trigger": 4.027,
     "status": "waiting entry (anchor 1 close)"
+   }
+  ],
+  "a1break_open": [
+   {
+    "symbol": "BILLUSDT.P",
+    "side": "SELL",
+    "anchor1": 0.003742,
+    "anchor1_time": "2026-12-18 23:45",
+    "anchor2": 0.003775,
+    "anchor2_time": "2026-12-19 22:00",
+    "anchor2_confirmed": "2026-12-19 22:00",
+    "trigger": 0.003742,
+    "id": "BILLUSDT.P|SELL|2026-12-19 22:15",
+    "entry": 0.003723,
+    "stop": 0.003775,
+    "target": 0.003619,
+    "entry_time": "2026-12-19 22:15",
+    "stop_pct": 1.397,
+    "variant": "Filter",
+    "status": "OPEN",
+    "last": 0.003712,
+    "R_now": 0.21
    },
    {
     "symbol": "MONADUSDT.P",
@@ -200,7 +222,16 @@
     "anchor2_time": "2026-12-19 05:30",
     "anchor2_confirmed": "2026-12-19 05:30",
     "trigger": 0.00871,
-    "status": "waiting entry (anchor 1 close)"
+    "id": "MONADUSDT.P|SELL|2026-12-19 22:45",
+    "entry": 0.008658,
+    "stop": 0.008755,
+    "target": 0.008464,
+    "entry_time": "2026-12-19 22:45",
+    "stop_pct": 1.12,
+    "variant": "Filter",
+    "status": "OPEN",
+    "last": 0.008677,
+    "R_now": -0.2
    },
    {
     "symbol": "NEARUSDT.P",
@@ -211,11 +242,41 @@
     "anchor2_time": "2026-12-19 05:30",
     "anchor2_confirmed": "2026-12-19 05:30",
     "trigger": 2.35,
-    "status": "waiting entry (anchor 1 close)"
+    "id": "NEARUSDT.P|SELL|2026-12-19 22:45",
+    "entry": 2.344,
+    "stop": 2.373,
+    "target": 2.286,
+    "entry_time": "2026-12-19 22:45",
+    "stop_pct": 1.237,
+    "variant": "Filter",
+    "status": "OPEN",
+    "last": 2.343,
+    "R_now": 0.03
    }
   ],
-  "a1break_open": [],
   "a1break_history": [
+   {
+    "symbol": "PIUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.05202,
+    "anchor1_time": "2026-12-19 02:30",
+    "anchor2": 0.05144,
+    "anchor2_time": "2026-12-19 19:30",
+    "anchor2_confirmed": "2026-12-19 19:30",
+    "trigger": 0.05202,
+    "id": "PIUSDT.P|BUY|2026-12-19 21:45",
+    "entry": 0.05206,
+    "stop": 0.05174,
+    "target": 0.0527,
+    "entry_time": "2026-12-19 21:45",
+    "stop_pct": 0.615,
+    "variant": "No Filter",
+    "status": "STOP",
+    "exit_time": "2026-12-19 22:00",
+    "R": -1.0,
+    "last": 0.0517,
+    "R_now": -1.12
+   },
    {
     "symbol": "XMRUSDT.P",
     "side": "SELL",
@@ -853,32 +914,10 @@
     "R": -1.0,
     "last": 0.992,
     "R_now": -0.86
-   },
-   {
-    "symbol": "MONADUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.0068,
-    "anchor1_time": "2026-12-11 03:00",
-    "anchor2": 0.00671,
-    "anchor2_time": "2026-12-11 06:00",
-    "anchor2_confirmed": "2026-12-11 06:00",
-    "trigger": 0.0068,
-    "id": "MONADUSDT.P|BUY|2026-12-11 17:45",
-    "entry": 0.00681,
-    "stop": 0.00666,
-    "target": 0.00711,
-    "entry_time": "2026-12-11 17:45",
-    "stop_pct": 2.203,
-    "variant": "Filter",
-    "status": "STOP",
-    "exit_time": "2026-12-11 18:30",
-    "R": -1.0,
-    "last": 0.00667,
-    "R_now": -0.93
    }
   ],
   "closed_R": 0.0,
-  "run": "2026-12-19 19:01 IST"
+  "run": "2026-12-19 23:17 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1694,6 +1733,6 @@
   "closed_R": 4.71,
   "run": "2026-12-18 14:19 IST"
  },
- "updated": "2026-12-19 19:01 IST",
+ "updated": "2026-12-19 23:17 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
