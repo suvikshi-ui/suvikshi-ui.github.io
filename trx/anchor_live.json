@@ -2,42 +2,21 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-23 03:00",
+  "last_closed_candle": "2026-12-23 07:00",
   "armed": [
    {
-    "symbol": "CCUSDT.P",
+    "symbol": "TRXUSDT.P",
     "side": "SELL",
-    "anchor1": 0.07656,
-    "anchor1_time": "2026-12-21 15:30",
-    "anchor2": 0.08028,
-    "anchor2_time": "2026-12-22 05:30",
-    "anchor2_confirmed": "2026-12-22 05:30",
-    "trigger": 0.07656,
+    "anchor1": 0.27982,
+    "anchor1_time": "2026-12-22 21:15",
+    "anchor2": 0.28361,
+    "anchor2_time": "2026-12-23 05:30",
+    "anchor2_confirmed": "2026-12-23 05:30",
+    "trigger": 0.27982,
     "status": "waiting entry (anchor 1 close)"
    }
   ],
-  "a1break_open": [
-   {
-    "symbol": "ONDOUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.1515,
-    "anchor1_time": "2026-12-21 22:15",
-    "anchor2": 0.1403,
-    "anchor2_time": "2026-12-22 05:30",
-    "anchor2_confirmed": "2026-12-22 05:30",
-    "trigger": 0.1515,
-    "id": "ONDOUSDT.P|BUY|2026-12-22 06:00",
-    "entry": 0.1526,
-    "stop": 0.1402,
-    "target": 0.1774,
-    "entry_time": "2026-12-22 06:00",
-    "stop_pct": 8.126,
-    "variant": "Filter",
-    "status": "OPEN",
-    "last": 0.1554,
-    "R_now": 0.23
-   }
-  ],
+  "a1break_open": [],
   "a1break_history": [
    {
     "symbol": "MUSDT.P",
@@ -701,7 +680,7 @@
    }
   ],
   "closed_R": -9.0,
-  "run": "2026-12-23 03:22 IST"
+  "run": "2026-12-23 07:19 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1650,6 +1629,6 @@
   "closed_R": 0.34,
   "run": "2026-12-22 15:00 IST"
  },
- "updated": "2026-12-23 03:22 IST",
+ "updated": "2026-12-23 07:19 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
