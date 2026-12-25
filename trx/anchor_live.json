@@ -2,7 +2,7 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-25 01:15",
+  "last_closed_candle": "2026-12-25 05:15",
   "armed": [
    {
     "symbol": "WLFIUSDT.P",
@@ -93,7 +93,8 @@
     "status": "waiting entry (anchor 1 close)"
    }
   ],
-  "a1break_open": [
+  "a1break_open": [],
+  "a1break_history": [
    {
     "symbol": "SOLUSDT.P",
     "side": "SELL",
@@ -110,12 +111,12 @@
     "entry_time": "2026-12-25 01:00",
     "stop_pct": 0.423,
     "variant": "No Filter",
-    "status": "OPEN",
-    "last": 59.765,
-    "R_now": 0.03
-   }
-  ],
-  "a1break_history": [
+    "status": "STOP",
+    "exit_time": "2026-12-25 02:00",
+    "R": -1.0,
+    "last": 60.094,
+    "R_now": -1.27
+   },
    {
     "symbol": "TRXUSDT.P",
     "side": "SELL",
@@ -753,32 +754,10 @@
     "R": -1.0,
     "last": 5.932,
     "R_now": -1.0
-   },
-   {
-    "symbol": "ADAUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.1311,
-    "anchor1_time": "2026-12-20 19:30",
-    "anchor2": 0.1305,
-    "anchor2_time": "2026-12-21 06:15",
-    "anchor2_confirmed": "2026-12-21 06:15",
-    "trigger": 0.1311,
-    "id": "ADAUSDT.P|BUY|2026-12-21 07:15",
-    "entry": 0.1312,
-    "stop": 0.1305,
-    "target": 0.1326,
-    "entry_time": "2026-12-21 07:15",
-    "stop_pct": 0.534,
-    "variant": "No Filter",
-    "status": "STOP",
-    "exit_time": "2026-12-21 08:15",
-    "R": -1.0,
-    "last": 0.1307,
-    "R_now": -0.71
    }
   ],
   "closed_R": -15.0,
-  "run": "2026-12-25 01:33 IST"
+  "run": "2026-12-25 05:32 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1741,6 +1720,6 @@
   "closed_R": -9.0,
   "run": "2026-12-24 12:17 IST"
  },
- "updated": "2026-12-25 01:33 IST",
+ "updated": "2026-12-25 05:32 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
