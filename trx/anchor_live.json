@@ -2,7 +2,7 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-26 20:45",
+  "last_closed_candle": "2026-12-27 00:45",
   "armed": [
    {
     "symbol": "SUIUSDT.P",
@@ -51,26 +51,6 @@
   ],
   "a1break_open": [
    {
-    "symbol": "XRPUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.8058,
-    "anchor1_time": "2026-12-25 21:15",
-    "anchor2": 0.8004,
-    "anchor2_time": "2026-12-26 09:30",
-    "anchor2_confirmed": "2026-12-26 09:30",
-    "trigger": 0.8058,
-    "id": "XRPUSDT.P|BUY|2026-12-26 18:30",
-    "entry": 0.8064,
-    "stop": 0.8023,
-    "target": 0.8146,
-    "entry_time": "2026-12-26 18:30",
-    "stop_pct": 0.508,
-    "variant": "No Filter",
-    "status": "OPEN",
-    "last": 0.8075,
-    "R_now": 0.27
-   },
-   {
     "symbol": "LINKUSDT.P",
     "side": "BUY",
     "anchor1": 7.782,
@@ -87,11 +67,33 @@
     "stop_pct": 0.843,
     "variant": "No Filter",
     "status": "OPEN",
-    "last": 7.837,
-    "R_now": 0.15
+    "last": 7.839,
+    "R_now": 0.18
    }
   ],
   "a1break_history": [
+   {
+    "symbol": "XRPUSDT.P",
+    "side": "BUY",
+    "anchor1": 0.8058,
+    "anchor1_time": "2026-12-25 21:15",
+    "anchor2": 0.8004,
+    "anchor2_time": "2026-12-26 09:30",
+    "anchor2_confirmed": "2026-12-26 09:30",
+    "trigger": 0.8058,
+    "id": "XRPUSDT.P|BUY|2026-12-26 18:30",
+    "entry": 0.8064,
+    "stop": 0.8023,
+    "target": 0.8146,
+    "entry_time": "2026-12-26 18:30",
+    "stop_pct": 0.508,
+    "variant": "No Filter",
+    "status": "STOP",
+    "exit_time": "2026-12-26 23:00",
+    "R": -1.0,
+    "last": 0.8028,
+    "R_now": -0.88
+   },
    {
     "symbol": "TAOUSDT.P",
     "side": "SELL",
@@ -729,32 +731,10 @@
     "R": 2.0,
     "last": 65.466,
     "R_now": 2.59
-   },
-   {
-    "symbol": "HBARUSDT.P",
-    "side": "BUY",
-    "anchor1": 0.04448,
-    "anchor1_time": "2026-12-22 00:45",
-    "anchor2": 0.0442,
-    "anchor2_time": "2026-12-22 12:15",
-    "anchor2_confirmed": "2026-12-22 12:15",
-    "trigger": 0.04448,
-    "id": "HBARUSDT.P|BUY|2026-12-22 13:30",
-    "entry": 0.04457,
-    "stop": 0.04431,
-    "target": 0.04509,
-    "entry_time": "2026-12-22 13:30",
-    "stop_pct": 0.583,
-    "variant": "No Filter",
-    "status": "TARGET",
-    "exit_time": "2026-12-22 14:30",
-    "R": 2.0,
-    "last": 0.04515,
-    "R_now": 2.23
    }
   ],
-  "closed_R": -9.0,
-  "run": "2026-12-26 21:12 IST"
+  "closed_R": -12.0,
+  "run": "2026-12-27 01:12 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1472,6 +1452,6 @@
   "closed_R": 5.93,
   "run": "2026-12-25 10:47 IST"
  },
- "updated": "2026-12-26 21:12 IST",
+ "updated": "2026-12-27 01:12 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
