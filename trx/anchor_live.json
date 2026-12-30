@@ -2,30 +2,9 @@
  "crypto": {
   "universe": "BingX perps (33)",
   "timeframe": "15m",
-  "last_closed_candle": "2026-12-30 00:30",
+  "last_closed_candle": "2026-12-30 05:45",
   "armed": [],
-  "a1break_open": [
-   {
-    "symbol": "AAVEUSDT.P",
-    "side": "SELL",
-    "anchor1": 93.22,
-    "anchor1_time": "2026-12-28 19:00",
-    "anchor2": 97.56,
-    "anchor2_time": "2026-12-29 05:30",
-    "anchor2_confirmed": "2026-12-29 05:30",
-    "trigger": 93.22,
-    "id": "AAVEUSDT.P|SELL|2026-12-29 23:15",
-    "entry": 93.02,
-    "stop": 94.96,
-    "target": 89.14,
-    "entry_time": "2026-12-29 23:15",
-    "stop_pct": 2.086,
-    "variant": "Filter",
-    "status": "OPEN",
-    "last": 92.04,
-    "R_now": 0.51
-   }
-  ],
+  "a1break_open": [],
   "a1break_history": [
    {
     "symbol": "ETHUSDT.P",
@@ -689,7 +668,7 @@
    }
   ],
   "closed_R": -3.0,
-  "run": "2026-12-30 00:45 IST"
+  "run": "2026-12-30 06:07 IST"
  },
  "nse": {
   "universe": "Nifty 100 (NSE)",
@@ -1495,6 +1474,6 @@
   "closed_R": 8.55,
   "run": "2026-12-29 09:27 IST"
  },
- "updated": "2026-12-30 00:45 IST",
+ "updated": "2026-12-30 06:07 IST",
  "rule_a1": "Rule (2 Nov 2026 16:35 IST): ZigZag++ 12/5/2 pivots (exact DevLucem/ZigLib port, confirmed only), raw swings ignored. SELL: A1 = previous day's last ZigZag HH; a ZigZag LH between A1 and A2 rejects (LL/HL allowed); A2 = first complete candle today fully above A1; entry = first close below A1. BUY mirror (ZigZag HH rejects). Stop = prior candle high/low, target 1:2, both-touch = stop. NSE entries 09:30-14:00, force-close 15:00. Crypto entries from 05:30 IST, no cutoff; unfilled Running force-closed at next 05:30."
 }
